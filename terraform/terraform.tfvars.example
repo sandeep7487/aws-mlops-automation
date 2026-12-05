@@ -1,0 +1,7 @@
+region            = "us-east-1"
+project           = "aws-mlops-demo"
+github_repository = "YOUR_GITHUB_USERNAME/aws-mlops-automation"
+github_branch     = "main"
+connection_arn    = "arn:aws:codeconnections:us-east-1:123456789012:connection/REPLACE_ME"
+# Set true ONLY for a disposable demo; destroy permanently removes artifacts/images.
+force_destroy_demo_data = false

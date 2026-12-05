@@ -1,0 +1,6 @@
+.git
+.venv
+terraform
+local-output
+**/__pycache__
+.pytest_cache
