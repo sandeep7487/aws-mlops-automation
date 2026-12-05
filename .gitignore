@@ -1,0 +1,16 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+.env
+*.tfstate*
+.terraform/
+*.tfvars
+!terraform/terraform.tfvars.example
+local-output/
+candidate.json
+release.json
+*.tfplan
+terraform/tfplan
+request.json
+response.json
